@@ -2,9 +2,10 @@
 
 .app {
   .app-description {
-      @media screen and(max-width: 767px) {
-          display: none
-      }
+    @media screen and (max-width: 767px) {
+      display: none;
+    }
+
     margin-top: 30px;
     display: flex;
     justify-content: center;
@@ -26,7 +27,7 @@
       color: $text-color;
       width: 400px;
       margin-top: 30px;
-      font-size:18px
+      font-size: 18px;
     }
   }
 
@@ -50,19 +51,18 @@
         margin-top: 30px;
         padding: 13px 20px;
 
-        select{
-            background-color:transparent;
-            color:$light-gray;
-            outline:none;
-            border:none;
+        select {
+          background-color: transparent;
+          color: $light-gray;
+          outline: none;
+          border: none;
         }
 
-    
-        svg{
-            margin-left: 30px;
-            margin-right: 30px;
-            color: $light-gray;
-            margin-top: 5px;
+        svg {
+          margin-left: 30px;
+          margin-right: 30px;
+          color: $light-gray;
+          margin-top: 5px;
         }
       }
 
@@ -84,8 +84,8 @@
     }
 
     .result {
-        margin-top: 30px;
-        
+      margin-top: 30px;
+
       h5 {
         color: $text-color;
         font-size: 20px;
@@ -93,14 +93,14 @@
 
       .content {
         margin-top: 20px;
-        padding: 20px 20px;
+        padding: 20px;
         color: $text-color;
         background-color: $gray-color;
         border-radius: 15px;
 
-        h6:nth-child(1){
-            color: $text-color;
-            font-size: 18px;
+        h6:nth-child(1) {
+          color: $text-color;
+          font-size: 18px;
         }
 
         h6:nth-child(2) {
@@ -108,24 +108,24 @@
           font-size: 18px;
           text-align: right;
           margin-top: 20px;
-         
-          svg{
+
+          svg {
             margin-left: 8px;
-            &:hover{
+
+            &:hover {
               cursor: pointer;
             }
           }
-
         }
       }
     }
 
-    .btn-danger{
-        padding: 10px;
-        margin-top: 40px;
-        margin-bottom: 50px;
-        width: 50%;
-        border-radius: 10px;
+    .btn-danger {
+      padding: 10px;
+      margin-top: 40px;
+      margin-bottom: 50px;
+      width: 50%;
+      border-radius: 10px;
     }
   }
 }
